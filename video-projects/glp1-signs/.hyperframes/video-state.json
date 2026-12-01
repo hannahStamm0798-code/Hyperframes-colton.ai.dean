@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "historyId": "a10ce8f2-0107-443c-9ca4-999ba69796e4",
+  "currentRevision": "2d1e503d-5830-47f8-b8f5-a19535b93bac",
+  "pendingChanges": false,
+  "files": {
+    "assets/gsap.min.js": {
+      "hash": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+      "content": "/root/.cache/hyperframes/history/a10ce8f2-0107-443c-9ca4-999ba69796e4/blobs/c1/c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+    },
+    "hyperframes.json": {
+      "hash": "7760693dcdca6a31fffd9ed53b7fe9b4d7877089b1778edc5a5de0cb4bac517d",
+      "content": "/root/.cache/hyperframes/history/a10ce8f2-0107-443c-9ca4-999ba69796e4/blobs/77/7760693dcdca6a31fffd9ed53b7fe9b4d7877089b1778edc5a5de0cb4bac517d"
+    },
+    "index.html": {
+      "hash": "8d6aaca67a4d1da00e8b065fef6739d01cec828042ab20ced70714a2d8333688",
+      "content": "/root/.cache/hyperframes/history/a10ce8f2-0107-443c-9ca4-999ba69796e4/blobs/8d/8d6aaca67a4d1da00e8b065fef6739d01cec828042ab20ced70714a2d8333688"
+    },
+    "meta.json": {
+      "hash": "5a08bdf3d219e7fccca6fafca2bc585be5d942b68acdd9dbd0954776a31bf56e",
+      "content": "/root/.cache/hyperframes/history/a10ce8f2-0107-443c-9ca4-999ba69796e4/blobs/5a/5a08bdf3d219e7fccca6fafca2bc585be5d942b68acdd9dbd0954776a31bf56e"
+    },
+    "package.json": {
+      "hash": "bcb8e06adb968fd70848699f5967976b5668070eef173b270f9f92dc03fa164b",
+      "content": "/root/.cache/hyperframes/history/a10ce8f2-0107-443c-9ca4-999ba69796e4/blobs/bc/bcb8e06adb968fd70848699f5967976b5668070eef173b270f9f92dc03fa164b"
+    },
+    "assets/bg.mp4": {
+      "hash": "0abe164d6817a023bb493927878d2c05e836b7dbf0037b6ca15e566d589786cb",
+      "content": "/root/.cache/hyperframes/history/a10ce8f2-0107-443c-9ca4-999ba69796e4/blobs/0a/0abe164d6817a023bb493927878d2c05e836b7dbf0037b6ca15e566d589786cb"
+    }
+  },
+  "revisions": {
+    "e645a713-b1ae-4969-a2e4-61ccdf6ae58c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796137339318,
+      "endedAt": 1796137339319,
+      "files": {
+        "assets/bg.mp4": {
+          "before": "/root/.cache/hyperframes/history/a10ce8f2-0107-443c-9ca4-999ba69796e4/blobs/05/057b10718f197263adb28c569dc9da4654a1ec5d401136997e7a514f28b40602",
+          "after": "/root/.cache/hyperframes/history/a10ce8f2-0107-443c-9ca4-999ba69796e4/blobs/0a/0abe164d6817a023bb493927878d2c05e836b7dbf0037b6ca15e566d589786cb"
+        }
+      }
+    },
+    "2d1e503d-5830-47f8-b8f5-a19535b93bac": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796137419248,
+      "endedAt": 1796137419249,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/a10ce8f2-0107-443c-9ca4-999ba69796e4/blobs/88/8804c06432bf1d82c264abfab62fde189f738eefe878ef50e04fcad8b1f075b9",
+          "after": "/root/.cache/hyperframes/history/a10ce8f2-0107-443c-9ca4-999ba69796e4/blobs/8d/8d6aaca67a4d1da00e8b065fef6739d01cec828042ab20ced70714a2d8333688"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "1bcf4261-b165-4e3e-b3c3-085a961b2855"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "1bcf4261-b165-4e3e-b3c3-085a961b2855",
+        "scope": "project",
+        "report": "/home/user/Hyperframes-colton.ai.dean/video-projects/glp1-signs/.hyperframes/artifacts/checks/1bcf4261-b165-4e3e-b3c3-085a961b2855.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 3000,
+            "contrast": true,
+            "strict": false,
+            "snapshots": false,
+            "browserGpuMode": "auto"
+          }
+        },
+        "createdAt": 1796137242768,
+        "contentHash": "f9a56aced35c8983dc0b42e41342d9a2a32b024b0673020c2b95447802545c16",
+        "revision": null,
+        "inputFingerprint": "46f2eb6ff39925b9e3bcbebe4b80de1ded8c4322bd47d9b60846659a3bd7c32b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "1fab8778-e2a7-49fc-9a21-056d263c0fc9",
+      "completedAt": 1796137477107,
+      "output": "/home/user/Hyperframes-colton.ai.dean/video-projects/glp1-signs/renders/glp1-signs.mp4",
+      "status": "completed",
+      "revision": "2d1e503d-5830-47f8-b8f5-a19535b93bac"
+    },
+    "retainedRevisions": [
+      "2d1e503d-5830-47f8-b8f5-a19535b93bac",
+      "e645a713-b1ae-4969-a2e4-61ccdf6ae58c"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
