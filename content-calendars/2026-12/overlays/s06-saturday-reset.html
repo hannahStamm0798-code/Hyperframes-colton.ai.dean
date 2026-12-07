@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: "OS"; src: url("../carousels-fonts/open-sans-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+@font-face { font-family: "OS"; src: url("../carousels-fonts/open-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+body { position: relative; font-family: Inter, "Noto Color Emoji", sans-serif; }
+.blk { position: absolute; left: 0; right: 0; padding: 0 60px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+
+/* style 1: white text, navy outline (native text reel) */
+.outline { color: #fff; font-weight: 800; letter-spacing: -0.01em; -webkit-text-stroke: 9px #001f3f; paint-order: stroke fill; text-shadow: 0 4px 18px rgba(0,20,40,0.35); gap: 10px; }
+.outline .h { font-size: 64px; line-height: 1.1; text-wrap: balance; }
+.outline .s { font-size: 46px; line-height: 1.2; text-wrap: balance; }
+.outline .li { font-size: 42px; line-height: 1.2; text-wrap: balance; }
+.outline .c { font-size: 42px; line-height: 1.2; text-wrap: balance; }
+
+/* style 2: brand boxes (navy on #ebe6e5, like the carousels) */
+.box { font-family: "OS", "Noto Color Emoji", sans-serif; color: #001f3f; font-weight: 800; gap: 22px; }
+.box p { line-height: 1.5; text-wrap: balance; }
+.box span { background: #ebe6e5; padding: 3px 16px 7px; border-radius: 14px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.box .h { font-size: 56px; }
+.box .s { font-size: 44px; font-weight: 700; }
+.box .s span { background: #001f3f; color: #f7f4f3; }
+
+/* style 3: Instagram text-tool look (personal Stories) */
+.note { gap: 18px; }
+.note p { font-size: 42px; font-weight: 600; line-height: 1.52; color: #111; max-width: 940px; text-wrap: balance; }
+.note p span { background: #fff; padding: 4px 14px; border-radius: 10px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.note p.big { font-size: 54px; font-weight: 800; }
+.note p span.kw { background: #001f3f; color: #fff; }
+
+.scrim { position: absolute; inset: 0; }
+</style></head><body><div class="blk note" style="top:215px"><p class="big"><span>Saturday reset ☀️</span></p></div><div class="blk note" style="top:1100px"><p class=""><span>Protein breakfast. Long walk. Phone off till 10.</span></p><p class=""><span>What’s your weekend non-negotiable?</span></p></div></body></html>
