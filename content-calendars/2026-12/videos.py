@@ -48,6 +48,7 @@ body { position: relative; font-family: Inter, "Noto Color Emoji", sans-serif; }
 # scrims keep white text readable without covering her face
 SCRIM_TOP = "linear-gradient(180deg, rgba(0,31,63,0.45) 0%, rgba(0,31,63,0) 30%)"
 SCRIM_LIST = "linear-gradient(180deg, rgba(0,31,63,0.42) 0%, rgba(0,31,63,0) 26%, rgba(0,31,63,0) 54%, rgba(0,31,63,0.48) 62%, rgba(0,31,63,0.48) 90%, rgba(0,31,63,0) 97%)"
+SCRIM_MID = "linear-gradient(180deg, rgba(0,31,63,0) 52%, rgba(0,31,63,0.42) 56%, rgba(0,31,63,0.42) 68%, rgba(0,31,63,0) 72%)"
 SCRIM_TOPBOT = "linear-gradient(180deg, rgba(0,31,63,0.45) 0%, rgba(0,31,63,0) 30%, rgba(0,31,63,0) 66%, rgba(0,31,63,0.4) 76%, rgba(0,31,63,0.4) 90%, rgba(0,31,63,0) 98%)"
 
 
@@ -74,9 +75,8 @@ def nt(top, *lines):
 # id, clip, start, duration(out), speed(>1 = slow-mo), zoom, x-shift, y-shift, scrim, blocks
 VIDEOS = [
     # ---------------- REELS ----------------
-    dict(id="r01-undereating", clip="019", ss=42, dur=12, zoom=1.0, scrim=SCRIM_TOPBOT, blocks=[
-        ol(210, ("h", "Under-eating is the fastest way to stay overweight while always feeling hungry.")),
-        ol(1560, ("s", "Your body isn’t broken.<br>It’s in survival mode.")),
+    dict(id="r01-undereating", clip="019", ss=43, dur=12, zoom=1.3, ydir="bottom", scrim=SCRIM_MID, blocks=[
+        ol(1075, ("h", "Under-eating is the fastest way to stay overweight while always feeling hungry.")),
     ]),
     dict(id="r02-stress-signs", clip="107", ss=0.5, dur=14, zoom=1.0, scrim=SCRIM_LIST, blocks=[
         ol(210, ("h", "Signs stress is running your hormones this December:")),
@@ -195,7 +195,7 @@ def main():
         z = v.get("zoom", 1.0); sp = v.get("speed", 1.0)
         W, H = round(1080 * z / 2) * 2, round(1920 * z / 2) * 2
         x = (W - 1080) // 2
-        y = 0 if v.get("ydir") == "top" else (H - 1920) // 2
+        y = 0 if v.get("ydir") == "top" else (H - 1920) if v.get("ydir") == "bottom" else (H - 1920) // 2
         src_len = v["dur"] / sp + 0.2
         vf = f"scale={W}:{H}:flags=lanczos,crop=1080:1920:{x}:{y},setsar=1"
         if sp != 1.0:
