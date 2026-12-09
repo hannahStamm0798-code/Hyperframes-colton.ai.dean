@@ -97,7 +97,7 @@ def tpoint(n, q, head, body):
 def tcover(q, kicker, head, pill):
     nums = "".join(f"<div>{i}</div>" for i in range(1, 6))
     return (f'<section class="slide plain"><div class="blob b1"></div><div class="blob b2"></div><div class="pq">{q}</div>'
-            f'<div class="ch"><div class="k">{kicker}</div><h1>{head}</h1><div class="pill">{pill}</div></div>'
+            f'<div class="ch">{f'<div class="k">{kicker}</div>' if kicker else ''}<h1>{head}</h1><div class="pill">{pill}</div></div>'
             f'<div class="row">{nums}</div><div class="hdl">@laurelksanti</div>{ARROW}</section>')
 
 
@@ -109,7 +109,7 @@ P = "50% 64%"
 
 CAROUSELS = {
     "holiday-habits": [
-        tcover(Q1, "Dietitian’s December check", "5 December habits quietly wrecking your hormones.", "and what to do instead →"),
+        tcover(Q1, "", "5 December habits quietly wrecking your hormones.", "and what to do instead →"),
         tpoint(1, Q1, "Skipping meals to “save” calories for the party.", "Eat a proper meal with protein before you go. You’ll arrive steady, not starving."),
         tpoint(2, Q1, "Running on coffee and cookies.", "Breakfast first, then coffee. Enjoy sweets after a meal, not on an empty stomach."),
         tpoint(3, Q1, "Cutting sleep to get it all done.", "Protect a wind-down hour. Short sleep can leave you hungrier and more stressed the next day."),
