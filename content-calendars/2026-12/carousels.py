@@ -30,6 +30,27 @@ body { background: #222; font-family: "OS", "Noto Color Emoji", sans-serif; }
 .cover .tx p { font-size: 70px; font-weight: 700; line-height: 1.45; }
 .pill { position: relative; display: inline-block; white-space: nowrap; background: var(--navy); color: #f7f4f3; font-weight: 700; font-size: 46px; border-radius: 16px; padding: 6px 18px 10px; }
 .arrow { position: absolute; right: 52px; bottom: 54px; width: 230px; height: 70px; }
+/* photo-free text slides */
+.plain { background: #f7f4f3; color: var(--navy); }
+.plain .blob { position: absolute; border-radius: 50%; }
+.plain .b1 { width: 620px; height: 620px; right: -230px; top: -230px; background: rgba(148,180,218,0.32); }
+.plain .b2 { width: 520px; height: 520px; left: -220px; bottom: -200px; background: rgba(246,181,170,0.38); }
+.plain .pq { position: absolute; left: 0; right: 0; top: 64px; text-align: center; font-style: italic; font-weight: 600; font-size: 40px; color: #c76d62; }
+.plain .num { position: absolute; left: 80px; top: 150px; display: flex; align-items: baseline; gap: 22px; }
+.plain .num b { font-size: 200px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: var(--navy); }
+.plain .num span { font-size: 34px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #c76d62; }
+.plain .cards { position: absolute; left: 80px; right: 80px; top: 420px; bottom: 170px; display: flex; flex-direction: column; justify-content: center; gap: 28px; }
+.plain .card { border-radius: 28px; padding: 40px 48px 44px; }
+.plain .card .k { display: flex; align-items: center; gap: 14px; font-size: 30px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 14px; }
+.plain .card .k i { font-style: normal; width: 46px; height: 46px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 28px; letter-spacing: 0; }
+.plain .mk { background: #fff; box-shadow: 0 14px 40px rgba(0,31,63,0.10); }
+.plain .mk .k { color: #c76d62; } .plain .mk .k i { background: #c76d62; color: #fff; }
+.plain .mk p { font-size: 54px; font-weight: 800; line-height: 1.22; text-wrap: balance; }
+.plain .in { background: var(--navy); color: #f7f4f3; }
+.plain .in .k { color: #f6b5aa; } .plain .in .k i { background: #f6b5aa; color: var(--navy); }
+.plain .in p { font-size: 42px; font-weight: 700; line-height: 1.36; text-wrap: pretty; }
+.plain .hdl { position: absolute; left: 80px; bottom: 66px; font-size: 30px; font-weight: 700; color: rgba(0,31,63,0.7); }
+.plain .arrow path { stroke: var(--navy); }
 </style></head><body>
 """
 ARROW = '<svg class="arrow" viewBox="0 0 230 70"><path d="M8 40 C 70 30, 140 30, 214 36 M 176 12 C 192 22, 204 30, 216 36 C 202 44, 190 52, 178 62" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -58,6 +79,14 @@ def cta(img, pos, q, head, body, pill, top=770):
             f'<div class="pill" style="margin-top:30px">{pill}</div></div></section>')
 
 
+def tpoint(n, q, head, body):
+    return (f'<section class="slide plain"><div class="blob b1"></div><div class="blob b2"></div><div class="pq">{q}</div>'
+            f'<div class="num"><span>Mistake</span><b>{n}</b></div><div class="cards">'
+            f'<div class="card mk"><div class="k"><i>✕</i>The habit</div><p>{head}</p></div>'
+            f'<div class="card in"><div class="k"><i>✓</i>Instead</div><p>{body}</p></div></div>'
+            f'<div class="hdl">@laurelksanti</div>{ARROW}</section>')
+
+
 Q1 = "“Why do I feel so off in December?”"
 Q2 = "“What should I eat at the party?”"
 Q3 = "“What did this year teach me?”"
@@ -67,16 +96,11 @@ P = "50% 64%"
 CAROUSELS = {
     "holiday-habits": [
         cover("s1.jpg", P, Q1, "5 December habits quietly wrecking your hormones.", "- and what to do instead."),
-        point("s2.jpg", P, Q1, "Mistake 1", "Skipping meals to “save” calories for the party.", "Instead",
-              "Eat a proper meal with protein before you go. You’ll arrive steady, not starving."),
-        point("s3.jpg", "50% 60%", Q1, "Mistake 2", "Running on coffee and cookies.", "Instead",
-              "Breakfast first, then coffee. Enjoy sweets after a meal, not on an empty stomach."),
-        point("s4.jpg", P, Q1, "Mistake 3", "Cutting sleep to get it all done.", "Instead",
-              "Protect a wind-down hour. Short sleep can leave you hungrier and more stressed the next day."),
-        point("s5.jpg", P, Q1, "Mistake 4", "Saying yes to everything.", "Instead",
-              "Pick the events that matter most. Constant rushing keeps your stress hormones high."),
-        point("s6.jpg", P, Q1, "Mistake 5", "Waiting until January to deal with it.", "Instead",
-              "Your symptoms don’t take a holiday. Get answers now and start 2027 with a plan."),
+        tpoint(1, Q1, "Skipping meals to “save” calories for the party.", "Eat a proper meal with protein before you go. You’ll arrive steady, not starving."),
+        tpoint(2, Q1, "Running on coffee and cookies.", "Breakfast first, then coffee. Enjoy sweets after a meal, not on an empty stomach."),
+        tpoint(3, Q1, "Cutting sleep to get it all done.", "Protect a wind-down hour. Short sleep can leave you hungrier and more stressed the next day."),
+        tpoint(4, Q1, "Saying yes to everything.", "Pick the events that matter most. Constant rushing keeps your stress hormones high."),
+        tpoint(5, Q1, "Waiting until January to deal with it.", "Your symptoms don’t take a holiday. Get answers now and start 2027 with a plan."),
         cta("s7.jpg", P, ("“Feeling off already?”", "“Let’s find out why.”"), "That’s what my Hormone Assessment is for.",
             "We look at your meals, sleep, stress and cycle together, so you know exactly where to start.", "Book via the link in bio"),
     ],
