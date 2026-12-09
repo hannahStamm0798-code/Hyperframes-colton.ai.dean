@@ -133,7 +133,7 @@ CAROUSELS = {
         tpoint(5, Q1, "Waiting until January to deal with it.", "Your symptoms don’t take a holiday. Get answers now and start 2027 with a plan."),
         tcta(("“Feeling off already?”", "“Let’s find out why.”"), "That’s what my Hormone Assessment is for.",
              "We look at your meals, sleep, stress and cycle together, so you know exactly where to start.",
-             ["1:1 virtual", "45 minutes", "Written plan"], "Book via the link in bio"),
+             ["1:1 virtual", "45 minutes", "3 action steps"], "Book via the link in bio"),
     ],
     "party-plate": [
         cover("s1.jpg", "50% 50%", Q2, "How to build a holiday party plate that won’t crash your blood sugar.", "- save this for your next party.", top=720),
