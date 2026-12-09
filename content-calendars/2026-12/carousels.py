@@ -58,6 +58,14 @@ body { background: #222; font-family: "OS", "Noto Color Emoji", sans-serif; }
 .plain .row { position: absolute; left: 80px; right: 80px; bottom: 170px; display: flex; gap: 16px; }
 .plain .row div { flex: 1; height: 96px; border-radius: 20px; background: #fff; box-shadow: 0 10px 30px rgba(0,31,63,0.08); display: flex; align-items: center; justify-content: center; font-size: 44px; font-weight: 800; }
 .plain .row div:last-child { background: var(--navy); color: #f7f4f3; }
+.plain .cq { position: absolute; left: 0; right: 0; top: 64px; text-align: center; font-style: italic; font-weight: 600; font-size: 40px; color: #c76d62; line-height: 1.3; }
+.plain .cq span { display: block; color: var(--navy); }
+.plain .ct { position: absolute; left: 80px; right: 80px; top: 260px; bottom: 120px; display: flex; flex-direction: column; justify-content: center; gap: 34px; }
+.plain .ct h1 { font-size: 88px; font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
+.plain .ct .card p { font-size: 42px; font-weight: 700; line-height: 1.36; text-wrap: pretty; }
+.plain .chips { display: flex; flex-wrap: wrap; gap: 12px; }
+.plain .chips span { background: rgba(148,180,218,0.35); border-radius: 999px; padding: 6px 22px 9px; font-size: 32px; font-weight: 700; }
+.plain .ct .pill { align-self: flex-start; font-size: 50px; padding: 10px 26px 14px; }
 </style></head><body>
 """
 ARROW = '<svg class="arrow" viewBox="0 0 230 70"><path d="M8 40 C 70 30, 140 30, 214 36 M 176 12 C 192 22, 204 30, 216 36 C 202 44, 190 52, 178 62" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -101,6 +109,14 @@ def tcover(q, kicker, head, pill):
             f'<div class="row">{nums}</div><div class="hdl">@laurelksanti</div>{ARROW}</section>')
 
 
+def tcta(q, head, body, chips, pill):
+    ch = "".join(f"<span>{c}</span>" for c in chips)
+    return (f'<section class="slide plain"><div class="blob b1"></div><div class="blob b2"></div>'
+            f'<div class="cq">{q[0]}<span>{q[1]}</span></div><div class="ct"><h1>{head}</h1>'
+            f'<div class="card mk"><p>{body}</p></div><div class="chips">{ch}</div><div class="pill">{pill}</div></div>'
+            f'<div class="hdl">@laurelksanti</div></section>')
+
+
 Q1 = "“Why do I feel so off in December?”"
 Q2 = "“What should I eat at the party?”"
 Q3 = "“What did this year teach me?”"
@@ -115,8 +131,9 @@ CAROUSELS = {
         tpoint(3, Q1, "Cutting sleep to get it all done.", "Protect a wind-down hour. Short sleep can leave you hungrier and more stressed the next day."),
         tpoint(4, Q1, "Saying yes to everything.", "Pick the events that matter most. Constant rushing keeps your stress hormones high."),
         tpoint(5, Q1, "Waiting until January to deal with it.", "Your symptoms don’t take a holiday. Get answers now and start 2027 with a plan."),
-        cta("s7.jpg", P, ("“Feeling off already?”", "“Let’s find out why.”"), "That’s what my Hormone Assessment is for.",
-            "We look at your meals, sleep, stress and cycle together, so you know exactly where to start.", "Book via the link in bio"),
+        tcta(("“Feeling off already?”", "“Let’s find out why.”"), "That’s what my Hormone Assessment is for.",
+             "We look at your meals, sleep, stress and cycle together, so you know exactly where to start.",
+             ["1:1 virtual", "45 minutes", "Written plan"], "Book via the link in bio"),
     ],
     "party-plate": [
         cover("s1.jpg", "50% 50%", Q2, "How to build a holiday party plate that won’t crash your blood sugar.", "- save this for your next party.", top=720),
