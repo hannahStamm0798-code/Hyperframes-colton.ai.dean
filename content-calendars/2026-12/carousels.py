@@ -51,6 +51,13 @@ body { background: #222; font-family: "OS", "Noto Color Emoji", sans-serif; }
 .plain .in p { font-size: 42px; font-weight: 700; line-height: 1.36; text-wrap: pretty; }
 .plain .hdl { position: absolute; left: 80px; bottom: 66px; font-size: 30px; font-weight: 700; color: rgba(0,31,63,0.7); }
 .plain .arrow path { stroke: var(--navy); }
+.plain .ch { position: absolute; left: 80px; right: 80px; top: 330px; }
+.plain .ch .k { font-size: 34px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #c76d62; margin-bottom: 26px; }
+.plain .ch h1 { font-size: 104px; font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
+.plain .ch .pill { margin-top: 44px; }
+.plain .row { position: absolute; left: 80px; right: 80px; bottom: 170px; display: flex; gap: 16px; }
+.plain .row div { flex: 1; height: 96px; border-radius: 20px; background: #fff; box-shadow: 0 10px 30px rgba(0,31,63,0.08); display: flex; align-items: center; justify-content: center; font-size: 44px; font-weight: 800; }
+.plain .row div:last-child { background: var(--navy); color: #f7f4f3; }
 </style></head><body>
 """
 ARROW = '<svg class="arrow" viewBox="0 0 230 70"><path d="M8 40 C 70 30, 140 30, 214 36 M 176 12 C 192 22, 204 30, 216 36 C 202 44, 190 52, 178 62" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -87,6 +94,13 @@ def tpoint(n, q, head, body):
             f'<div class="hdl">@laurelksanti</div>{ARROW}</section>')
 
 
+def tcover(q, kicker, head, pill):
+    nums = "".join(f"<div>{i}</div>" for i in range(1, 6))
+    return (f'<section class="slide plain"><div class="blob b1"></div><div class="blob b2"></div><div class="pq">{q}</div>'
+            f'<div class="ch"><div class="k">{kicker}</div><h1>{head}</h1><div class="pill">{pill}</div></div>'
+            f'<div class="row">{nums}</div><div class="hdl">@laurelksanti</div>{ARROW}</section>')
+
+
 Q1 = "“Why do I feel so off in December?”"
 Q2 = "“What should I eat at the party?”"
 Q3 = "“What did this year teach me?”"
@@ -95,7 +109,7 @@ P = "50% 64%"
 
 CAROUSELS = {
     "holiday-habits": [
-        cover("s1.jpg", P, Q1, "5 December habits quietly wrecking your hormones.", "- and what to do instead."),
+        tcover(Q1, "Dietitian’s December check", "5 December habits quietly wrecking your hormones.", "and what to do instead →"),
         tpoint(1, Q1, "Skipping meals to “save” calories for the party.", "Eat a proper meal with protein before you go. You’ll arrive steady, not starving."),
         tpoint(2, Q1, "Running on coffee and cookies.", "Breakfast first, then coffee. Enjoy sweets after a meal, not on an empty stomach."),
         tpoint(3, Q1, "Cutting sleep to get it all done.", "Protect a wind-down hour. Short sleep can leave you hungrier and more stressed the next day."),
