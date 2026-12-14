@@ -19,15 +19,15 @@ body { background: #222; font-family: "OS", "Noto Color Emoji", sans-serif; }
   text-shadow: 0 0 2px rgba(0,20,40,0.6), 0 2px 14px rgba(0,20,40,0.55); }
 .quote .t2 { display: block; color: #f6b5aa; margin-top: 6px; text-shadow: 0 0 2px rgba(0,20,40,0.9), 0 2px 12px rgba(0,20,40,0.75); }
 .tx { position: absolute; left: 60px; right: 60px; text-align: center; font-weight: 800; color: var(--navy); }
-.tx p { line-height: 1.5; }
-.tx span { background: var(--box); padding: 3px 16px 7px; border-radius: 14px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.tx p { line-height: 1.28; }
+.tx span { display: inline-block; background: var(--box); padding: 14px 28px 18px; border-radius: 22px; }
 .up { text-transform: uppercase; font-size: 48px; text-wrap: balance; }
 .sent { font-size: 42px; font-weight: 700; text-wrap: balance; }
 .tx p + p { margin-top: 28px; }
 .tx span.lbl { display: block; font-size: 36px; background: none; padding: 0; color: #fff; letter-spacing: 0.12em; text-transform: uppercase; text-shadow: 0 2px 12px rgba(0,0,0,0.75); margin-bottom: 8px; }
 .tx span.lbl.h { color: #f4c2b8; margin-top: 30px; }
 .cover .tx { left: 88px; right: 110px; text-align: left; }
-.cover .tx p { font-size: 70px; font-weight: 700; line-height: 1.45; }
+.cover .tx p { font-size: 70px; font-weight: 700; line-height: 1.2; }
 .pill { position: relative; display: inline-block; white-space: nowrap; background: var(--navy); color: #f7f4f3; font-weight: 700; font-size: 46px; border-radius: 16px; padding: 6px 18px 10px; }
 .arrow { position: absolute; right: 52px; bottom: 54px; width: 230px; height: 70px; }
 /* photo-free text slides */
