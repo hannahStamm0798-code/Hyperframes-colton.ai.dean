@@ -136,7 +136,7 @@ CAROUSELS = {
              ["1:1 virtual", "45 minutes", "3 action steps"], "Book via the link in bio"),
     ],
     "party-plate": [
-        cover("s5.jpg", P, Q2, "How to build a holiday party plate that won’t crash your blood sugar.", "- save this for your next party.", top=720),
+        cover("s1.jpg", "50% 50%", Q2, "How to build a holiday party plate that won’t crash your blood sugar.", "- save this for your next party.", top=720),
         point("s5.jpg", P, Q2, "Step 1", "Start with protein.", "Why it helps",
               "Turkey, salmon, shrimp, eggs or cheese. Protein first helps keep your blood sugar steadier."),
         point("s5.jpg", P, Q2, "Step 2", "Fill half your plate with veg.", "Why it helps",
