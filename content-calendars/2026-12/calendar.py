@@ -64,8 +64,8 @@ If you want a plan that fits your December (and your body), that’s exactly wha
          tags="#hormonebalance #perimenopause #holidaystress #cortisol #womenshealth",
          alt="Seven-slide carousel with Laurel Santiago in a red sweater listing 5 December habits that affect women’s hormones and what to do instead."),
     dict(week=0, date="Fri 11 Dec", kind="story", id="s03-cortisol-quiz", title="Stress-hormone quiz",
-         purpose="Familiarity", cta="Quiz",
-         sticker="Add a Quiz sticker under the question: “Skipping breakfast” (correct) / “A 20-minute walk”. Follow-up frame: “Going hours on just coffee keeps your stress hormones higher. A gentle walk usually helps bring them down.”"),
+         purpose="Familiarity", cta="Quiz", style="2 image frames: question, then answer", slides=2,
+         sticker="Frame 1: add a Quiz sticker in the empty space under the question with the options “Skipping breakfast” (set as correct) / “A 20-minute walk”. Frame 2: post straight after, as the answer reveal."),
     dict(week=0, date="Sat 12 Dec", kind="reel", id="r02-stress-signs", title="Signs stress is running your hormones",
          style="List reel, white text with navy outline", purpose="Saves + enquiries", cta="Book the Hormone Assessment",
          caption="""Signs stress is running your hormones this December 👇

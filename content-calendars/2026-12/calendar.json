@@ -76,7 +76,9 @@
    "title": "Stress-hormone quiz",
    "purpose": "Familiarity",
    "cta": "Quiz",
-   "sticker": "Add a Quiz sticker under the question: “Skipping breakfast” (correct) / “A 20-minute walk”. Follow-up frame: “Going hours on just coffee keeps your stress hormones higher. A gentle walk usually helps bring them down.”"
+   "style": "2 image frames: question, then answer",
+   "slides": 2,
+   "sticker": "Frame 1: add a Quiz sticker in the empty space under the question with the options “Skipping breakfast” (set as correct) / “A 20-minute walk”. Frame 2: post straight after, as the answer reveal."
   },
   {
    "week": 0,
