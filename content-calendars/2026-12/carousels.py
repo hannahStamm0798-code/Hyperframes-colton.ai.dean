@@ -72,6 +72,8 @@ ARROW = '<svg class="arrow" viewBox="0 0 230 70"><path d="M8 40 C 70 30, 140 30,
 
 
 def quote(q):
+    if not q:
+        return ""
     if isinstance(q, tuple):
         return f'<div class="quote">{q[0]}<span class="t2">{q[1]}</span></div>'
     return f'<div class="quote">{q}</div>'
@@ -119,7 +121,7 @@ def tcta(q, head, body, chips, pill):
 
 Q1 = "“Why do I feel so off in December?”"
 Q2 = "“What should I eat at the party?”"
-Q3 = "“Why does nothing I try work?”"
+Q3 = ""  # no top question on the 26 Dec carousel
 Q4 = "“This year will be different…”"
 P = "50% 64%"
 
