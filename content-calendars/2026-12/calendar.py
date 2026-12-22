@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 WEEKS = [
     ("Week 1 · Dec 7–13", "Survival-mode season", "December stress, under-eating and cortisol. Builds trust before the big asks."),
     ("Week 2 · Dec 14–20", "Holiday plates", "Protein, blood sugar and enjoying the food without guilt. Launches the lab-testing offer in Stories."),
-    ("Week 3 · Dec 21–27", "Rest and reflect", "Solstice, coffee, Christmas, and what 2026 taught Laurel. Starts the “5 women” call-out."),
+    ("Week 3 · Dec 21–27", "Rest and reflect", "Solstice, coffee, Christmas, and the patterns Laurel saw in 2026. Starts the “5 women” call-out."),
     ("Week 4 · Dec 28–31", "Calling in 2027", "Resolutions done right, the 5-women spots, and the testing offer."),
 ]
 
@@ -201,11 +201,11 @@ Follow @laurelksanti for more small changes that make a big difference to your h
     dict(week=2, date="Thu 24 Dec", kind="story", id="s08-christmas-eve", title="Christmas Eve message",
          purpose="Familiarity", cta="None",
          sticker="No sticker. Just warmth. Optional GIF sticker (snowflake or tree)."),
-    dict(week=2, date="Sat 26 Dec", kind="carousel", id="lessons-2026", title="What 2026 taught me",
+    dict(week=2, date="Sat 26 Dec", kind="carousel", id="lessons-2026", title="5 hormone patterns from 2026",
          style="Brand carousel, 7 slides", purpose="Authority", cta="DM 2027",
-         caption="""What 2026 taught me about women’s hormones 🤍
+         caption="""5 hormone patterns I saw in women again and again in 2026 🤍
 
-This year I sat with so many women who felt tired, frustrated and unheard. Here’s what I learned from them:
+This year I sat with so many women who felt tired, frustrated and unheard. Different lives, different bodies, but the same patterns kept showing up:
 
 1. Most women aren’t eating too much. They’re eating too little, too late.
 2. “It’s just your age” is never the full answer.
@@ -213,13 +213,13 @@ This year I sat with so many women who felt tired, frustrated and unheard. Here�
 4. Protein at breakfast changes more than people expect.
 5. No two women need the same plan.
 
-The one that stays with me most is number 2. I can’t count how many women came to me after being told their symptoms were “just age” or “just stress”. Age is part of the story. But blood sugar, sleep, stress, nutrients and what’s showing up in your blood work are the rest of it, and those are things we can actually work on.
+The one I see most is number 2. I can’t count how many women came to me after being told their symptoms were “just age” or “just stress”. Age is part of the story. But blood sugar, sleep, stress, nutrients and what’s showing up in your blood work are the rest of it, and those are things we can actually work on.
 
 Thank you for trusting me with your health this year.
 
 For 2027, I’m calling in 5 women who want to feel like themselves again. That includes your Hormone Assessment, a full blood work panel and a plan built around your body. DM me “2027” to find out more.""",
          tags="#hormonehealth #perimenopause #womenshealth #functionalnutrition #dietitian",
-         alt="Seven-slide carousel of Laurel Santiago sharing five lessons from 2026 about women’s hormones, ending with a call-out for 5 women for 2027."),
+         alt="Seven-slide carousel of Laurel Santiago sharing five hormone patterns she saw in women in 2026, ending with a call-out for 5 women for 2027."),
     dict(week=2, date="Sun 27 Dec", kind="story", id="s09-2027-poll", title="What do you want to fix first?",
          purpose="Familiarity + research", cta="Quiz/poll",
          sticker="Add a 4-option Quiz sticker (set any answer as correct) or a slider: “Energy” / “Sleep” / “Weight” / “Mood”. Use the answers to shape January content."),

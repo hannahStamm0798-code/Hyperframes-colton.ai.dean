@@ -119,7 +119,7 @@ def tcta(q, head, body, chips, pill):
 
 Q1 = "“Why do I feel so off in December?”"
 Q2 = "“What should I eat at the party?”"
-Q3 = "“What did this year teach me?”"
+Q3 = "“Why does nothing I try work?”"
 Q4 = "“This year will be different…”"
 P = "50% 64%"
 
@@ -151,16 +151,16 @@ CAROUSELS = {
             "No food rules. No guilt. Just what actually helps women feel better.", "Follow @laurelksanti"),
     ],
     "lessons-2026": [
-        cover("s5.jpg", "50% 82%", Q3, "I spent 2026 helping women with their hormones. Here’s what I learned.", "- lesson 1 surprises people."),
-        point("s5.jpg", "50% 82%", Q3, "Lesson 1", "Most women aren’t eating too much. They’re eating too little, too late.", "What I saw",
-              "Coffee for breakfast, a small lunch, starving by 8pm. More food earlier changed everything.", top=680),
-        point("s5.jpg", "50% 82%", Q3, "Lesson 2", "“It’s just your age” is never the full answer.", "What I saw",
+        cover("s5.jpg", "50% 82%", Q3, "5 hormone patterns I saw in women again and again in 2026.", "- number 1 surprises people."),
+        point("s5.jpg", "50% 82%", Q3, "Pattern 1", "Most women aren’t eating too much. They’re eating too little, too late.", "What it looks like",
+              "Coffee for breakfast, a small lunch, starving by 8pm. Eating more, earlier, changes everything.", top=680),
+        point("s5.jpg", "50% 82%", Q3, "Pattern 2", "“It’s just your age” is never the full answer.", "What it looks like",
               "Age is part of the story. Blood sugar, sleep, stress and nutrients are the rest of it."),
-        point("s5.jpg", "50% 82%", Q3, "Lesson 3", "Small changes beat perfect plans.", "What I saw",
-              "The women who did best didn’t overhaul everything. They changed one thing and kept it."),
-        point("s5.jpg", "50% 82%", Q3, "Lesson 4", "Protein at breakfast changes more than people expect.", "What I saw",
+        point("s5.jpg", "50% 82%", Q3, "Pattern 3", "Small changes beat perfect plans.", "What it looks like",
+              "The women who do best don’t overhaul everything. They change one thing and keep it."),
+        point("s5.jpg", "50% 82%", Q3, "Pattern 4", "Protein at breakfast changes more than people expect.", "What it looks like",
               "Fewer cravings, steadier energy, better mood. It’s the first thing I look at."),
-        point("s5.jpg", "50% 82%", Q3, "Lesson 5", "No two women need the same plan.", "What I saw",
+        point("s5.jpg", "50% 82%", Q3, "Pattern 5", "No two women need the same plan.", "What it looks like",
               "Same symptoms, different causes. That’s why I never hand out a one-size-fits-all plan."),
         cta("s5.jpg", "50% 82%", ("“Ready for 2027?”", "“Let’s make it different.”"), "I’m calling in 5 women who want to feel like themselves again in 2027.",
             "Hormone Assessment, full blood work panel and a plan built around you.", "DM me “2027”"),
