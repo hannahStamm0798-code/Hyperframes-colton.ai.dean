@@ -1,5 +1,5 @@
 // node shoot-carousel.cjs <workspace> <carousel dir>  -> out/slide-N.png at 2x (2160x2700) for crisp text
-const { chromium } = require(process.argv[2] + '/node_modules/playwright');
+let chromium; try { ({ chromium } = require(process.argv[2] + '/node_modules/playwright')); } catch (e) { ({ chromium } = require('playwright')); }
 (async () => {
   const dir = process.argv[3];
   let b;
