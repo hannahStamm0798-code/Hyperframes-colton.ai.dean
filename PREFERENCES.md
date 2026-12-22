@@ -44,4 +44,5 @@ Accumulated taste for video work in this workspace. **Read before every video ta
 - Ad-looking Stories — keep Stories personal ("I had a client this week…"). (2026-11-04)
 - Reusing a clip on the same topic. (2026-10-29)
 - Myths without context — the myth slide must make sense on its own. (2026-11-11)
+- Framing Laurel as learning ("what I learned", "lessons", "what this year taught me") — it lowers her authority. Use "patterns I see", "what keeps coming up", "common experiences women have". (2026-12-22)
 - Alcohol in hormone-content footage. (2026-11-16)
